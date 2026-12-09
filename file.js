@@ -122,7 +122,7 @@ function nth( list, pos) {
 
 
 
-// //practice stage 1
+// PRACTICE MY MISTAKES
 // for (let i = 10; i > 0; i--){
 //   console.log(i);
 // }
@@ -171,6 +171,23 @@ console.log(halving(10));
 
 function includes(l, x) {
   for (let node = l; node !== null; node = node.rest){
-    
+    if (node.value === x) return true;
   }
+  return false;
 }
+
+//console.log(includes(arrayToList(), 4));
+
+function sum(list) {
+  if (list === null) return 0;
+
+  return list.value + sum(list.rest);
+}
+
+//why value and rest is undefined?
+
+
+
+
+
+console.log(sum(arrayToList()));
