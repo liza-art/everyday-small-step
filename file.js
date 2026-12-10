@@ -1,17 +1,17 @@
 const show = document.getElementById("result");
 
-function sum(arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) {
-  let total = 0;
-  for (let i = 0; i < arr.length; i++) {
+// function sum(arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) {
+//   let total = 0;
+//   for (let i = 0; i < arr.length; i++) {
    
-    total += arr[i];
-    console.log(typeof sum);
-  }
+//     total += arr[i];
+//     console.log(typeof sum);
+//   }
  
-  return total;
-}
+//   return total;
+// }
 
-show.textContent = sum();
+//show.textContent = sum();
 
 
 // function reverseArray(arr = [1, 2, 3]) {
@@ -185,9 +185,34 @@ function sum(list) {
 }
 
 //why value and rest is undefined?
-
-
-
-
-
+//console.log(arrayToList());
 console.log(sum(arrayToList()));
+console.log(sum)
+
+
+//HOMEWORK  chapter 1
+function sumUpTo(n) {
+  let sum = 0;
+  for (let num = 0; num <= n; num++){
+    sum += num;
+  }
+  return sum;
+}
+
+console.log(sumUpTo(4));
+
+
+//recursive method
+function factorial(n) {
+  
+
+}
+
+
+//loop method
+function factorial(n = 5) {
+  if (n === 0) return 1;
+  return n * factorial(n - 1);
+}
+
+console.log(factorial())
